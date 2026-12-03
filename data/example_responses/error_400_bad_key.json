@@ -1,0 +1,15 @@
+{
+  "note": "The real error when API_KEY is wrong, recorded on Gemini on 2026-12-03. Groq returns 401 for a wrong key.",
+  "response": {
+    "status_code": 400,
+    "body": [
+      {
+        "error": {
+          "code": 400,
+          "message": "Please pass a valid API key",
+          "status": "INVALID_ARGUMENT"
+        }
+      }
+    ]
+  }
+}

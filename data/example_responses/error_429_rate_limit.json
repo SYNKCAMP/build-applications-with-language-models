@@ -1,0 +1,15 @@
+{
+  "note": "Prepared sample, not a recorded run. It shows the shape of a 429 error from Gemini's OpenAI-compatible endpoint. client.py waits and retries this error up to 3 times.",
+  "response": {
+    "status_code": 429,
+    "body": [
+      {
+        "error": {
+          "code": 429,
+          "message": "Resource has been exhausted (e.g. check quota).",
+          "status": "RESOURCE_EXHAUSTED"
+        }
+      }
+    ]
+  }
+}

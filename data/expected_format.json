@@ -1,0 +1,19 @@
+{
+  "description": "The JSON object the reply drafter returns for each ticket. Chapter 7 builds the first four keys. Chapter 18 adds needs_policy and policy_topic.",
+  "keys": {
+    "category": "One of: Fees, Hostel, Exams, IT account, Scholarship, Other",
+    "urgent": "true or false. Policy rule 5 says when a ticket is urgent.",
+    "summary": "One sentence under 25 words.",
+    "draft_reply": "The reply to the student, under 120 words.",
+    "needs_policy": "true if a correct reply needs a Greenhill rule that the reply policy doesn't give, such as a date, a time or an exam rule.",
+    "policy_topic": "One of: scholarship dates, answer-sheet viewing, hostel late entry, fee refund. null if needs_policy is false."
+  },
+  "example": {
+    "category": "Fees",
+    "urgent": false,
+    "summary": "Student paid the hostel fee twice by UPI and asks for one payment back.",
+    "draft_reply": "Dear Rohan, thank you for writing. The Accounts office handles refunds. Please reply with the 12-digit UPI transaction ID (UTR) and the payment date for both payments. The Accounts office will check them and contact you. Regards, Greenhill Help Desk",
+    "needs_policy": false,
+    "policy_topic": null
+  }
+}

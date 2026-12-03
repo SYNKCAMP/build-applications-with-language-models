@@ -1,0 +1,41 @@
+{
+  "note": "A real reply from gemini-3.5-flash-lite on 2026-12-03. finish_reason is stop.",
+  "response": {
+    "id": "-KkRa_b3O_P1z7sPhYaUwQ8",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "Dear Student,\n\nThank you for bringing this urgent issue to our attention. We have notified maintenance immediately, and a team is being dispatched to room B-214 right away to inspect the leak and ensure the wiring is safe. \n\nPlease stay clear of the affected area until the issue has been resolved. \n\nBest regards,  \nGreenhill College Help Desk",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "extra_content": {
+            "google": {
+              "thought_signature": "EqQBCqEBAVjVB3sqbHioyI6AGcIf4n7EXanJwS8hA2v1+se8w9XrGUM5vjsGQTpomczKA7ILfGBx7Kh/F04GmOhpjGW2zf/yjX4zoL6VGE2/lPqxDf4CfSuVAXDkkoUXvI1btS4vZGB2HtxStz4XIjD+gaUg67VndsNgdTphqD06vip9jpNVKteYCDN5UrHCaHpwIzux23xjB3Fp7eKV1G0UZrQsRnQ="
+            }
+          }
+        }
+      }
+    ],
+    "created": 1796319738,
+    "model": "gemini-3.5-flash-lite",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 75,
+      "prompt_tokens": 39,
+      "total_tokens": 114,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": null
+    }
+  }
+}

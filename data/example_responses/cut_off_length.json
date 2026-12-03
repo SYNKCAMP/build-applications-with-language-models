@@ -1,0 +1,41 @@
+{
+  "note": "A real reply cut off by max_tokens=15, recorded on 2026-12-03. finish_reason is length.",
+  "response": {
+    "id": "_KkRa5G4OZnl4t4PpYXakAc",
+    "choices": [
+      {
+        "finish_reason": "length",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "Dear Student,\n\nThank you for bringing this urgent safety",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "extra_content": {
+            "google": {
+              "thought_signature": "EqQBCqEBAVjVB3s1+xM0A/p4eFvDAMt+1BP9AbBQGOZuIC20sr7at52bQFV6+bp6qkk2Dpn0Zeb0UBp9vvwjABgXbHCVSHhEnqgWFYGR1GPi/ZqoA/Es1Bk4o/dpa56zSIbnklca6EWfZy5AMviM5s3+SuAU8Da8Zznhjof+5xJoSHRKeDAKSQzYxYZ9V1gOtMToCG2Dj+40KCHKubiaNjxECRfHInM="
+            }
+          }
+        }
+      }
+    ],
+    "created": 1796319741,
+    "model": "gemini-3.5-flash-lite",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 39,
+      "total_tokens": 50,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": null
+    }
+  }
+}

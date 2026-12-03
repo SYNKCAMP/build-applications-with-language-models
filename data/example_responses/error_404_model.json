@@ -1,0 +1,15 @@
+{
+  "note": "The real error for a misspelt model name, recorded on Gemini on 2026-12-03.",
+  "response": {
+    "status_code": 404,
+    "body": [
+      {
+        "error": {
+          "code": 404,
+          "message": "models/gemini-3.5-flash-lit is not found for API version v1main, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+          "status": "NOT_FOUND"
+        }
+      }
+    ]
+  }
+}
