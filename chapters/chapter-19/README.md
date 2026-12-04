@@ -8,7 +8,7 @@ When a step points to a table “above”, that table is in the same chapter of 
 
 ## Build it: draft from a supplied policy passage
 
-You create `app/grounded.py`, which drafts a reply from one passage and lists its citations. Then the pipeline redrafts every policy ticket from its passage.
+You create `app/grounded.py`, which drafts a reply from one passage and lists its citations. Then the pipeline redrafts every policy ticket from its passage. Each passage in `data/policy_passages/` starts with its ID. For example, `hostel_late_entry.md` starts with `[P3] Hostel late entry`.
 
 ### Create the grounded drafter
 
@@ -78,7 +78,7 @@ def citations(text):
     return re.findall(r"\[(P\d)\]", text)  # every [P1], [P2], ... in the draft
 ```
 
-What you see: The pattern finds a square bracket, the letter P, one digit and a closing bracket. Nothing runs yet.
+What you see: The pattern finds a square bracket, the letter P, one digit and a closing bracket. The round brackets mark the part to keep, so `findall` returns `P3`, not `[P3]`. Nothing runs yet.
 
 ![Create the grounded drafter, step 4](images/create-the-grounded-drafter-4.png)
 

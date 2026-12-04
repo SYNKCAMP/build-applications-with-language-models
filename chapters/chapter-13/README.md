@@ -42,7 +42,7 @@ What you see: The function has three new arguments, each with a default. A call 
 
 ### Create `app/evaluate.py`
 
-**Step 1.** In the editor, create a new file `app/evaluate.py`.
+**Step 1.** In the file list on the left, right-click `app`, click New File, type `evaluate.py`, then press Enter.
 
 What you see: The editor opens an empty file.
 

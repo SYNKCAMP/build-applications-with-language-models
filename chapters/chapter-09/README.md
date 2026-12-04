@@ -56,7 +56,7 @@ What you see: The editor shows the first two steps. `dict(ticket)` makes a copy 
 
 ### Check the JSON and run from the terminal
 
-**Step 1.** Below the line `data = draft_json(ticket)  # step 2: draft the reply as JSON`, add these lines with the same indent:
+**Step 1.** Below the line `data = draft_json(ticket)  # step 2: draft the reply as JSON`, add these lines. Press Enter at the end of that line. Press Backspace until the cursor is at the far left, then paste. The code already has its own spaces.
 
 File: `app/pipeline.py`
 
@@ -87,7 +87,7 @@ if __name__ == "__main__":
         print(json.dumps(run(ticket), indent=2, ensure_ascii=False))
 ```
 
-What you see: The editor shows the block. `or` picks `["GH-1041"]` when you type no IDs. `A if condition else B` gives A when the condition is true, and B when it isn’t. So the word `all` loads all 12 tickets. `json.dumps` prints each result as JSON text. `ensure_ascii=False` keeps the ₹ sign readable.
+What you see: The editor shows the block. `or` picks `["GH-1041"]` when you type no IDs. `A if condition else B` gives A when the condition is true, and B when it isn’t. So the word `all` loads all 12 tickets. `[load_ticket(i) for i in ids]` loads one ticket for each ID and puts them in a list. `json.dumps` prints each result as JSON text. `ensure_ascii=False` keeps the ₹ sign readable.
 
 ![Check the JSON and run from the terminal, step 2](images/check-the-json-and-run-from-the-terminal-2.png)
 

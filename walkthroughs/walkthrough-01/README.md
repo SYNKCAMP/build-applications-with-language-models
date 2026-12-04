@@ -55,7 +55,7 @@ What you see: In a Codespace, the tab never shows a dot, because the Codespace s
 python app/walkthrough1.py
 ```
 
-What you see: One row appears for each ticket, with its finish reason and token counts. The 12 calls take about a minute. The last line reads `Saved outputs/walkthrough1.md`.
+What you see: One row appears for each ticket, with its finish reason and token counts. The 12 calls take about 1 to 3 minutes. The last line reads `Saved outputs/walkthrough1.md`.
 
 ```text
 GH-1041 [stop] input tokens: 333, output tokens: 99
@@ -83,7 +83,12 @@ What you see: This is a Markdown file: plain text with simple marks, such as `##
 
 ![Walkthrough 1, step 5](images/step-5.png)
 
-**Step 6.** In the file list, right-click `outputs`, click New File, type `tokens.md`, then press Enter. In that file, make a table with 3 columns: ticket, output tokens and finish reason. Copy the numbers from the terminal.
+**Step 6.** In the file list, right-click `outputs`, click New File, type `tokens.md`, then press Enter. In that file, make a table with 3 columns: ticket, output tokens and finish reason. Paste these two lines first. Then add one row for each ticket, with the numbers from the terminal.
+
+```markdown
+| Ticket | Output tokens | Finish reason |
+|---|---|---|
+```
 
 What you see: Your table has 12 rows, from GH-1041 to GH-1052.
 
@@ -95,7 +100,7 @@ What you see: You have one ticket ID. You read its reply in the next step.
 
 ![Walkthrough 1, step 7](images/step-7.png)
 
-**Step 8.** In `outputs/walkthrough1.md`, read the reply with the most output tokens. Check it against checklist item 6: polite and under 120 words.
+**Step 8.** In `outputs/walkthrough1.md`, read the reply with the most output tokens. Check it against checklist item 6: polite and under 120 words. Count the words by hand, or paste the draft into a word counter.
 
 What you see: Tokens and words are different counts. A reply of 120 output tokens can still be under 120 words.
 

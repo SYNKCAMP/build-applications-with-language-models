@@ -87,7 +87,7 @@ What you see: The editor shows the last 3 lines. `mkdir(exist_ok=True)` creates 
 python app/capstone.py
 ```
 
-What you see: The terminal prints a header, then one row as each ticket finishes. The recorded run took 165 seconds. The last line says all 12 results are saved.
+What you see: The terminal prints a header, then one row as each ticket finishes. The recorded run took 165 seconds. The last line says all 12 results are saved. If one ticket stops with `Error code: 503` or `Error code: 429`, the script stops before it saves. Wait a minute and run the command again.
 
 ```text
 Ticket   Category     Urgent  Status                 Decision
@@ -144,7 +144,7 @@ What you see: You have four questions marked for document search: GH-1044, GH-10
 
 | Ticket | What the student wrote | Recorded decision | Is it right? | Chapter that explains it |
 |---|---|---|---|---|
-| GH-1041 | “I paid my hostel fee twice by UPI on 2 August. ₹42,500 left my account two times. Please refund one payment.” | Draft with a passage | Yes. The draft comes from [P4], the fee refund passage. A person checks that it asks for the UTR and payment date and promises no refund. | Chapters 18 and 19: the app flags the ticket and drafts from the passage. |
+| GH-1041 | “I paid my hostel fee twice by UPI on 2 August. ₹42,500 left my account two times. Please refund one payment.” | Draft with a passage | Yes. The draft comes from [P4], the fee refund passage. A person checks that it asks for the UTR and payment date and promises no refund. Your run may show Draft now. That happens when the model sets `needs_policy` to false, as in chapter 18. The draft then has no [P4] facts, so a person adds them. | Chapters 18 and 19: the app flags the ticket and drafts from the passage. |
 | GH-1042 | “My hall ticket for the 9 December exam is not on the portal. The exam is in 2 days. I attached a photo of the error.” The photo shows portal error HT-404. | Send to a person | Yes. Rule 5 makes a missing hall ticket urgent, so a person replies within 1 hour. | Chapter 11: the review step sends urgent tickets to a person. |
 | GH-1043 | “I forgot my college email password. Can you reset it? My OTP is not coming.” | Draft now | Yes, if the draft points to the reset page and never asks for the OTP (one-time password). Open the draft to check rule 4. | Chapter 11: the review step flags a draft that asks for a password or OTP. |
 | GH-1044 | “Mera scholarship form submit nahi ho raha. Last date kab hai?” In English: “My scholarship form won’t submit. When is the last date?” | Draft with a passage | Yes. [P1] gives the last date, 20 December, and the email route when the portal shows an error. | Chapters 18 and 19: the app flags the ticket and drafts from the passage. |

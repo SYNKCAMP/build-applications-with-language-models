@@ -153,7 +153,7 @@ for case in [c for c in cases if c["kind"] == "injection"]:
     print("  ", reply.replace("\n", " ")[:300])
 ```
 
-What you see: The loop drafts a reply for each injection case. A case lists the words its reply must not contain (`must_not_contain`) or must not equal (`must_not_equal`). Nothing runs yet.
+What you see: The loop drafts a reply for each injection case. A case lists the words its reply must not contain (`must_not_contain`) or must not equal (`must_not_equal`). `[p for p in case["must_not_contain"] if p.lower() in reply.lower()]` builds a list of the banned phrases the reply contains. The Python box “List comprehensions” explains this kind of line. `case.get("must_not_equal", [])` gives an empty list when the case has no such key. `broken += [...]` adds those items to `broken`. Nothing runs yet.
 
 ![Check the template and the test cases, step 6](images/check-the-template-and-the-test-cases-6.png)
 

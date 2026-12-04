@@ -99,11 +99,11 @@ with open("outputs/compare_models.md", "w", encoding="utf-8") as report:
                 continue  # go on with the next ticket
 ```
 
-What you see: `mkdir(exist_ok=True)` creates the `outputs` folder if it isn’t there yet. The loop drafts each ticket on each model. `time.sleep` waits before each request. `except Exception as error` catches any error the request raises. `continue` skips to the next ticket.
+What you see: `mkdir(exist_ok=True)` creates the `outputs` folder if it isn’t there yet. The loop drafts each ticket on each model. `time.sleep` waits before each request. `except Exception as error` catches any error the request raises. `continue` skips to the next ticket. `client.py` pauses only when the last call was less than `PAUSE_SECONDS` ago. The script waits first, so that pause stays outside the timed part.
 
 ![Create app/compare_models.py, step 3](images/create-app-compare-models-py-3.png)
 
-**Step 4.** Below the line `continue  # go on with the next ticket`, add these lines. Keep the indentation as shown:
+**Step 4.** Below the line `continue  # go on with the next ticket`, add these lines. Press Enter at the end of that line. Press Backspace until the cursor is at the far left, then paste. The code already has its own spaces.
 
 File: `app/compare_models.py`
 
@@ -155,9 +155,9 @@ gemma-4-31b-it           GH-1045   55.6 s  243 words
 Replies saved in outputs/compare_models.md
 ```
 
-_Recorded on gemini-3.5-flash-lite on 3 December 2026. Your wording will differ._
+_Recorded on three models on 3 December 2026. Your wording will differ._
 
-A model can report a wrong token count. On the recorded run, `gemma-4-31b-it` reported 0 output tokens for a reply of 232 words. Count the words as well.
+A model can report a wrong token count. On the recorded run, `gemma-4-31b-it` reported 21 output tokens for a reply of 243 words. Count the words as well.
 
 ![Test run](images/test-run.png)
 

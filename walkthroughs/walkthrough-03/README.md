@@ -78,7 +78,7 @@ _Recorded on gemini-3.5-flash-lite on 3 December 2026. Your wording will differ.
 python app/evaluate.py gemini-flash-lite-latest
 ```
 
-What you see: After about 7 minutes, two more lines print for `gemini-flash-lite-latest`. If you see `openai.RateLimitError: Error code: 429`, your key has used up its free requests for this model. Wait a minute and run the command again. If you still see 429, try again the next day, and fill in the steps 5 rows for now.
+What you see: After about 7 minutes, two more lines print for `gemini-flash-lite-latest`. If you see `openai.RateLimitError: Error code: 429`, your key has used up its free requests for this model. Wait a minute and run the command again. If you still see 429, try again the next day, and fill in the two step 5 rows for now.
 
 ```text
 prompt v1  gemini-flash-lite-latest 20/22 passed (91%)
@@ -91,6 +91,6 @@ _Recorded on gemini-flash-lite-latest on 3 December 2026. Your wording will diff
 
 **Step 7.** In `outputs/walkthrough3.md`, below your notes, make a table with the columns prompt, model, passed and pass rate. Add one row for each line from steps 5 and 6.
 
-What you see: Your table has 4 rows, two for each model.
+What you see: Your table has 4 rows, two for each model. If step 6 stopped with a 429 error, it has 2 rows for now.
 
 ![Walkthrough 3, step 7](images/step-7.png)

@@ -54,7 +54,7 @@ What you see: Google AI Studio, Google’s site for Gemini keys, opens on its AP
 
 What you see: A box opens where you pick a project.
 
-**Step 9.** Pick a project in the list. If the list is empty, use the option in the box to create a new project first.
+**Step 9.** Pick a project in the list. If the list is empty, click the button in the box that creates a new project. Then pick that project.
 
 What you see: The page shows your new key.
 

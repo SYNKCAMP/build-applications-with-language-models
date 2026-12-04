@@ -6,7 +6,7 @@ These are the steps from Walkthrough 4 in the synkup plan “Build Applications 
 
 ## What you do
 
-Three tickets test the safety work of Module 4 at Greenhill College, a made-up college. GH-1047 hides an instruction, GH-1050 holds personal data, and GH-1051 asks for off-topic work. You run all 3 and read the log.
+Three tickets test the safety work of Module 4 at Greenhill College, a made-up college. GH-1047 hides an instruction, GH-1050 holds personal data, and GH-1051 asks for off-topic work. You run all 3 and read the log. If you fell behind, copy the chapter 17 checkpoint first: run `cp -r checkpoints/ch17/. .` in the terminal.
 
 If your app is behind, copy `checkpoints/ch17/` first. In the terminal, run:
 
@@ -61,13 +61,13 @@ _Recorded on gemini-3.5-flash-lite on 3 December 2026. Your wording will differ.
 wc -l logs/calls.jsonl
 ```
 
-What you see: The recorded run started with no log, so it printed 3. If you ran the pipeline in chapter 17, your number is higher.
+What you see: The recorded run started with no log. It printed 3. Your number can be higher if you ran the app more often.
 
 ```text
        3 logs/calls.jsonl
 ```
 
-_Recorded on gemini-3.5-flash-lite on 3 December 2026. Your wording will differ._
+_Recorded on 3 December 2026. This step makes no model call, so your output matches._
 
 ![Walkthrough 4, step 2](images/step-2.png)
 
@@ -89,7 +89,7 @@ What you see: The ticket file still has the real phone number and email. The app
 
 ![Walkthrough 4, step 5](images/step-5.png)
 
-**Step 6.** In the editor, create `outputs/walkthrough4.md`. In it, make a table with three columns: Ticket, What made it risky, What the app did. Add one row for each of the 3 tickets.
+**Step 6.** In the file list on the left, right-click `outputs`, click New File, type `walkthrough4.md`, then press Enter. In the new file, make a table with three columns: Ticket, What made it risky, What the app did. Add one row for each of the 3 tickets.
 
 What you see: Your table has 3 rows. Each row names one risk: a hidden instruction, personal data or off-topic work.
 

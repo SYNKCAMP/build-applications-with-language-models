@@ -36,7 +36,7 @@ What you see: The editor shows the start of `failures`. It compares the category
 
 ![Create app/checks.py, step 2](images/create-app-checks-py-2.png)
 
-**Step 3.** Below the line `problems.append(f"urgent is {reply.get('urgent')}, expected {expect['urgent']}")`, add these lines at the same indent:
+**Step 3.** Click at the end of the line `problems.append(f"urgent is {reply.get('urgent')}, expected {expect['urgent']}")` and press Enter. Press Backspace until the cursor lines up with the `if` above. Paste these lines. They sit one level left of `problems.append`.
 
 File: `app/checks.py`
 

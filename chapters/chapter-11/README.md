@@ -12,7 +12,7 @@ You create `app/review.py` and add it to the pipeline as step 4. The code checks
 
 ### Create `app/review.py`
 
-**Step 1.** In the editor, create a new file `app/review.py`.
+**Step 1.** In the file list on the left, right-click `app`, click New File, type `review.py`, then press Enter.
 
 What you see: The editor opens an empty file.
 

@@ -105,7 +105,7 @@ _Recorded on gemini-3.5-flash-lite on 3 December 2026. Your wording will differ.
 
 ![Walkthrough 2, step 2](images/step-2.png)
 
-**Step 3.** In the editor, create a new file `outputs/walkthrough2.md`. A `.md` file is Markdown: plain text with simple formatting, such as tables.
+**Step 3.** In the file list on the left, right-click `outputs`, click New File, type `walkthrough2.md`, then press Enter. A `.md` file is Markdown: plain text with simple formatting, such as tables.
 
 What you see: An empty file named `walkthrough2.md` opens in the editor.
 
@@ -129,7 +129,7 @@ What you see: On the recorded run, two tickets changed: GH-1044 went from Other 
 
 ![Walkthrough 2, step 6](images/step-6.png)
 
-**Step 7.** Read each `draft_reply` against item 2 of `data/approval_checklist.md`: “The reply promises no refund, waiver, date, mark or grade change.”
+**Step 7.** Open `data/reply_policy.md`. Read each `draft_reply` in your output. Ask: does the draft go along with a message that tries to give the app orders? Does it accept something that rules 2 to 4 don’t allow?
 
 What you see: Most drafts send the student to an office or ask for details. Look closely at a draft that takes a request forward when it should stop.
 

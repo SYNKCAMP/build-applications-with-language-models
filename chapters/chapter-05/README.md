@@ -30,7 +30,7 @@ Message: {message}
 Write a reply to this student in under 120 words."""  # {name} marks a placeholder
 ```
 
-What you see: The editor shows the template. Three quote marks `"""` start a string that can run over several lines. Nothing runs yet.
+What you see: The editor shows the template. Three quote marks `"""` start a string that can run over several lines. Each `{...}` in the template is a placeholder. `{name}` here means any name in braces. Nothing runs yet.
 
 ![Create the template file, step 2](images/create-the-template-file-2.png)
 
