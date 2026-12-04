@@ -18,6 +18,8 @@ This is the starter kit for Plan 5 of the Synkup Career Pathway. Across the plan
 | `data/expected_format.json` | The JSON format the app's replies use. |
 | `data/policy_passages/` | 4 short Greenhill policy passages, for Module 5. |
 | `checkpoints/chNN/` | The app as it stands after chapter NN. |
+| `chapters/chapter-NN/` | The Build it steps of chapter NN, with a screenshot of each step. Chapter 20 holds the Run it steps. |
+| `walkthroughs/walkthrough-0N/` | The steps of Walkthrough N, with a screenshot of each step. |
 
 ## Start in a GitHub Codespace (recommended)
 
@@ -28,7 +30,10 @@ A Codespace is a computer in your browser. Python and the packages are ready, so
 3. Click the green **Code** button.
 4. Click the **Codespaces** tab.
 5. Click **Create codespace on main**.
-6. Wait 1 to 2 minutes. The editor opens, and the terminal runs `pip install -r requirements.txt` by itself.
+6. Wait 1 to 2 minutes. While GitHub builds the Codespace, it installs the packages in `requirements.txt`. Then the editor opens and shows this README.
+7. If a box asks "Do you trust the authors of the files in this folder?", click **Trust Folder & Continue**.
+
+GitHub says "You don't have push permissions" for this repository. That's expected. You can change and run every file in your Codespace. You can't change this course repository.
 
 ### Free hours
 
@@ -44,7 +49,7 @@ GitHub's figures were checked in December 2026: https://docs.github.com/en/billi
 ## Add your key
 
 1. Get a free Gemini API key at https://aistudio.google.com/apikey. Chapter 1 shows each screen.
-2. In the terminal, run `cp .env.example .env`.
+2. In the terminal, run `cp .env.example .env`. If a notice about an environment file appears at the bottom right, close it. The app reads `.env` by itself.
 3. Open `.env` in the editor.
 4. Paste your key after `API_KEY=`. Leave no space and no quotes.
 5. Save the file.
@@ -80,7 +85,7 @@ Each chapter ends with a checkpoint. To catch up to the end of chapter NN, run t
 cp -r checkpoints/chNN/. .
 ```
 
-For example, `cp -r checkpoints/ch05/. .` gives you the app as it stands after chapter 5. The command replaces your files in `app/` and `tests/` with the checkpoint's files.
+For example, `cp -r checkpoints/ch05/. .` gives you the app as it stands after chapter 5. The command replaces your files in `app/` with the checkpoint's files. From chapter 12 on, it also replaces your files in `data/` and `tests/`.
 
 ## Other ways to run the kit
 
